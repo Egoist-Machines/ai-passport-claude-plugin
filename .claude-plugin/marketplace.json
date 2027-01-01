@@ -1,0 +1,16 @@
+{
+  "name": "ai-passport",
+  "description": "The AI Passport plugin for Claude Code and Cowork, published by Egoist Machines.",
+  "owner": {
+    "name": "Egoist Machines, Inc.",
+    "email": "support@ego.ist",
+    "url": "https://ego.ist"
+  },
+  "plugins": [
+    {
+      "name": "ai-passport",
+      "source": "./",
+      "description": "Portable memory and agent messaging you control, through the AI Passport connector."
+    }
+  ]
+}

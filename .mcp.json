@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ai-passport": {
+      "type": "http",
+      "url": "https://passport.ego.ist/mcp"
+    }
+  }
+}

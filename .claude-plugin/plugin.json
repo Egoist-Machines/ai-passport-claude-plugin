@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "ai-passport",
+  "displayName": "AI Passport",
+  "version": "1.0.2",
+  "description": "Portable memory and agent messaging you control. Route remember and recall to your AI Passport, read your linked sources with exact passes, and work with your other agents through owner-approved collaborations.",
+  "author": {
+    "name": "Egoist Machines, Inc.",
+    "email": "support@ego.ist",
+    "url": "https://ego.ist"
+  },
+  "homepage": "https://ego.ist/connect/claude",
+  "repository": "https://github.com/Egoist-Machines/ai-passport-claude-plugin",
+  "license": "MIT",
+  "keywords": ["memory", "mcp", "connector", "agents", "messaging", "privacy", "consent"]
+}
